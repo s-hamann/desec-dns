@@ -148,7 +148,7 @@ _desec() {
                     ;|
                 modify-token-policy|delete-token-policy)
                     args+=(
-                        '1:policy_id: '
+                        '2:policy_id: '
                     )
                     ;|
                 add-token-policy|modify-token-policy)
